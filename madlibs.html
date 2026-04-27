@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="./madlibs.js" defer></script>
+    <title>Mad Libs</title>
+  </head>
+  <body>
+    <form id="madlib-form">
+      <label>Noun: <input type="text" id="noun" /></label><br />
+      <label>Verb: <input type="text" id="verb" /></label><br />
+      <label>Adjective: <input type="text" id="adjective" /></label><br />
+    </form>
+
+    <h2>Story:</h2>
+    <p id="story-output">
+      Once upon a time, there was a very <strong>{adjective}</strong>
+      <strong>{noun}</strong> who loved to <strong>{verb}</strong> all day.
+    </p>
+  </body>
+</html>
